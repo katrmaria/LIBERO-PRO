@@ -1,19 +1,19 @@
-bddl_files_path: "./LIBERO-PRO/libero/libero/bddl_files/"
-script_path: "./LIBERO-PRO/notebooks/generate_init_states.py"
-init_file_dir: "./LIBERO-PRO/libero/libero/init_files/"
+bddl_files_path: "/cephyr/users/mariakat/Alvis/openvla/openvla_repo/experiments/robot/libero/LIBERO-PRO/libero/libero/bddl_files/"
+script_path: "/cephyr/users/mariakat/Alvis/openvla/openvla_repo/experiments/robot/libero/LIBERO-PRO/notebooks/generate_init_states.py"
+init_file_dir: "/cephyr/users/mariakat/Alvis/openvla/openvla_repo/experiments/robot/libero/LIBERO-PRO/libero/libero/init_files/"
 
-use_environment: true
+use_environment: false
 use_swap: false
 use_object: false
 use_language: false
-use_task: false
+use_task: true
 
 ood_task_configs:
-  environment: "./libero_ood/ood_environment.yaml"
-  swap: "./libero_ood/ood_spatial_relation.yaml"
-  object: "./libero_ood/ood_object.yaml"
-  language: "./libero_ood/ood_language.yaml"
-  task: "./libero_ood/ood_task.yaml"
+  environment: "/cephyr/users/mariakat/Alvis/openvla/openvla_repo/experiments/robot/libero/LIBERO-PRO/libero_ood/ood_environment.yaml"
+  swap: "/cephyr/users/mariakat/Alvis/openvla/openvla_repo/experiments/robot/libero/LIBERO-PRO/libero_ood/ood_spatial_relation.yaml"
+  object: "/cephyr/users/mariakat/Alvis/openvla/openvla_repo/experiments/robot/libero/LIBERO-PRO/libero_ood/ood_object.yaml"
+  language: "/cephyr/users/mariakat/Alvis/openvla/openvla_repo/experiments/robot/libero/LIBERO-PRO/libero_ood/ood_language.yaml"
+  task: "/cephyr/users/mariakat/Alvis/openvla/openvla_repo/experiments/robot/libero/LIBERO-PRO/libero_ood/ood_task.yaml"
 
 perturbation_mapping:
   use_environment: env
